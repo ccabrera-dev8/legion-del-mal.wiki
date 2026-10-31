@@ -4,5 +4,5 @@ Algun texto de relleno
 
 ## Subtitulo
 
-Ir aqui para el [contacto]()
+Ir aqui para el [contacto](https://github.com/ccabrera-dev8/legion-del-mal/wiki/Contact#content-page)
 
