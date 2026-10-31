@@ -2,7 +2,7 @@
 - [ir a home](Home)
 
 ## About
-- [ir a about]()
+- [ir a about](About)
 
 ## Contact
-- [ir a contact]()
+- [ir a contact](Contact)
